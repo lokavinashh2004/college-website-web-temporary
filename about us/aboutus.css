@@ -1,0 +1,538 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  .wrapper,
+  .content {
+    position: relative;
+    width: 100%;
+    z-index: 1;
+  }
+  
+  .content {
+    overflow-x: hidden;
+  }
+
+  img{
+    width: 100%;
+  }
+  
+  .content .section {
+    width: 100%;
+    height: 100vh;
+  }
+  
+  .content .section.hero {
+    background-image: url("images/image.png");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+  
+  .image-container {
+    width: 100%;
+    height: 100vh;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 2;
+    perspective: 500px;
+    overflow: hidden;
+  }
+  
+  .image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center center;
+  }
+
+  .first{
+    background-color: #218B82;
+    height: 400px;
+  }
+ .start{
+margin-left: 40px;
+margin-top: 30px;
+padding-top: 40px;
+text-align: justify;
+ }
+ .first p{
+  margin-left: 40px;
+  text-align: justify;
+  font-family: "poppins";
+  font-size: 1.3rem;
+  color: white;
+ }
+.imagee{
+height: 150px;
+width: 400px;
+float: right;
+margin-top: 7%;
+margin-right: 14%;
+}
+
+
+
+.container {
+  display: flex;
+  height: 400px;
+}
+
+.sidebar {
+  background-color: #B5A9FF;
+  width: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: black;
+}
+
+.sidebar .rotate {
+  transform: rotate(-90deg);
+  font-size: 3rem;
+  font-weight: bold;
+}
+.contentt {
+  flex: 1;
+  background-color: white;
+  font-family: "Poppins", sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #333;
+}
+.right-section {
+  background-color: #A2A5AD;
+  width: 200px;
+}
+
+.contentt p{
+
+padding: 30px;
+}
+
+
+.three{
+  height: 350px;
+  background-color: #90CDC3;
+}
+
+.imag{
+  height: 175px;
+width: 400px;
+float: left;
+margin-top: 87px;
+margin-left: 200px;
+}
+
+.stop{
+
+margin-left: 60%;
+padding-top: 30px;
+
+}
+
+.vision h2, .mission h2 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.vision p, .mission p {
+  font-size: 1rem;
+  text-align: justify;
+  line-height: 1.6;
+}
+.vision-mission-container {
+  display: flex;
+  background-image: url('images/Rectangle.png');
+  background-size: cover;
+  padding: 20px;
+  height: 380px;
+
+}
+.mission{
+  padding: 40px;
+  background-color: white;
+  margin-left: 20px;
+ border-radius: 20px;
+}
+
+.vision{
+  padding:40px;
+  background-color: white;
+  border-radius: 20px;
+}
+
+.five{
+
+background-color: #333;
+height: 400px;
+}
+
+
+.word {
+  margin-top: 20px;
+  padding: 20px;
+  text-align: center;
+  background-image: url("images/color.png");
+  height: 300px;
+  opacity: 100%;
+}
+
+.quality-policy h3 {
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.quality-policy p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #333;
+}
+
+ .card {
+            display: flex;
+            align-items: center;
+           background-image: url("images/blue.png");
+            color: white;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            height: 400px;
+        }
+
+        .card-content {
+            flex: 2;
+            padding: 30px;
+            line-height: 1.6;
+        }
+
+        .quote-icon {
+            font-size: 24px;
+            color: #ffc107;
+        }
+
+        .quote {
+            font-size: 24px;
+            margin: 10px 0;
+        }
+
+        .profile-info {
+            font-weight: bold;
+            color: #ffc107;
+            margin-top: 20px;
+            font-size: 2rem;
+        }
+
+        .profile-info p {
+            margin: 5px 0;
+            color: #ddd;
+        }
+
+        .card-image {
+            flex: 1;
+            
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .card-image img {
+            width: 150px;
+            height: auto;
+            object-fit: cover;
+            margin-bottom: 20px;
+            margin-right: 40%;
+        }
+
+.card2 {
+  display: flex;
+  flex-direction: row; /* Aligns image left, content right */
+  align-items: center;
+ background-image: url("images/green.png");
+  color: white;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  margin-top: 20%;
+  height: 400px;
+}
+
+.card-image2 {
+  flex: 1;
+  
+  align-items: center;
+  justify-content: center;
+  padding-bottom: 120px;
+}
+
+.card-image2 img {
+  width: 210px;
+  height: 270px;
+  object-fit: cover;
+  margin-bottom: 20px;
+  margin-left: 150px;
+  margin-top: 50px;
+}
+
+.card-content2 {
+  flex: 2;
+  padding: 30px;
+  line-height: 1.6;
+}
+
+.quote-icon {
+  font-size: 24px;
+  color: #ffc107;
+}
+
+.quote2 {
+  font-size: 24px;
+  margin: 10px 0;
+}
+
+.profile-info2 {
+  font-weight: bold;
+  color: #ffc107;
+  margin-top: 20px;
+  font-size: 1.5rem;
+}
+
+.profile-info2 p {
+  margin: 5px 0;
+  color: #ddd;
+}
+
+.six{
+  background-color: #1a1aff;
+  height: 200px;
+ 
+}
+
+
+
+
+
+
+/* footer */
+.footer {
+  background-color: #1F628B;
+  color: #333;
+  height: 800px;
+  display: flex;
+    justify-content: flex-start;
+    
+}
+
+.abc{
+height: 20px;
+width: 20px;
+/* margin-right: 130px; */
+margin-top: 30px;
+margin-left: 60px;
+}
+.column{
+  display: flex;
+    align-items: center; /* Vertically aligns both headings */
+    gap: 1rem;
+    position: fixed;
+    left: 100px;
+   padding-top: 20px;
+}
+.column h1{
+  font-size: 2.2rem;
+  color: #F9DD69;
+}
+.column h2{
+  font-size: 0.8rem;
+  color: white;
+}
+.highlight{
+  color:#F9DD69; 
+}
+.vertical-line {
+  width: 2px;               /* Line thickness */
+  height: 40px;            /* Line height */
+  background-color: #341717;  /* Line color */
+          
+}
+
+.campus{
+  margin-top: 130px;
+  color: #001284;
+}
+
+.line {
+  width: 169px;               /* Line thickness */
+  height: 2px;            /* Line height */
+  background-color: #F9DD69; 
+  margin-top: 2px;
+  margin-left: 3px; /* Line color */
+          
+}
+
+.campus p{
+  color: black;
+  padding: 10px;
+  gap: 9px;
+}
+.icon{
+  height: 10px;
+  width: 10px;
+position: absolute;
+right: 95%;
+bottom:13.2%;
+ 
+}
+
+.contact{
+padding-top: 280px;
+position: absolute;
+right: 67.4%;
+}
+
+.contact h1{
+  color: #001284;
+}
+  
+.line1 {
+  width: 80px;               /* Line thickness */
+  height: 1px;            /* Line height */
+  background-color: #F9DD69; 
+  margin-top: 2px;
+  margin-left: 3px; /* Line color */
+          
+}
+
+.contact p{
+  color: black;
+  margin-top: 4px;
+}
+.explore{
+position: absolute;
+right: 650px;
+margin-top: 100px;
+color: #001284;
+}
+
+.line2{
+  width: 80px;               /* Line thickness */
+  height: 2px;            /* Line height */
+  background-color: #F9DD69; 
+  margin-top: 2px;
+  margin-left: 3px; /* Line color */
+          
+}
+.explore ul{
+  text-decoration: none;
+  list-style-type: none;
+  padding: 10px;
+}
+.explore ul li{
+  padding: 10px;
+  color: black;
+}
+
+.quicklinks{
+  position: absolute;
+  left: 75%;
+  margin-top: 100px;
+  color: #001284;
+}
+.quicklinks ul{
+  text-decoration: none;
+  list-style-type: none;
+  padding: 10px;
+}
+.quicklinks ul li{
+  padding: 10px;
+  color: black;
+}
+
+.Voyagers{
+position: absolute;
+right: 600px;
+bottom: 100px;
+color: #001284;
+}
+.Voyagers ul{
+
+  list-style-type: none;
+  text-decoration: none;
+}
+.Voyagers ul li{
+  padding: 10px;
+  color: black;
+}
+
+
+.adms{
+  position: absolute;
+  right: 14%;
+  bottom: 100px;
+  color: #001284;
+}
+.adms ul{
+  list-style-type: none;
+  text-decoration: none;
+}
+
+.adms ul li{
+  padding: 10px;
+  color: black;
+}
+
+.line3{
+
+  width: 124px;               /* Line thickness */
+  height: 2px;            /* Line height */
+  background-color: #F9DD69; 
+  margin-top: 2px;
+  margin-left: 3px; /* Line color */
+          
+}
+.line5{
+
+  width: 190px;               /* Line thickness */
+  height: 2px;            /* Line height */
+  background-color: #F9DD69; 
+  margin-top: 2px;
+  margin-left: 3px; /* Line color */
+    
+}
+.address{
+position: absolute;
+bottom: 310px;
+left: 80px;
+}
+.address h1{
+  color: #001284;
+}
+.address p{
+  color: black;
+  padding: 2px;
+}
+.line11{
+  width: 210px;               /* Line thickness */
+  height: 2px;            /* Line height */
+  background-color: #F9DD69; 
+  margin-top: 2px;
+  margin-left: 3px; /* Line color */
+    
+}
+.map {
+  width: 100%; /* Adjust as needed */
+  display: flex;
+  justify-content: center;
+  position: absolute;
+  bottom: 0px;
+  right: 420px;
+}
+
+.map-iframe {
+  width: 600px;  /* Adjust width */
+  height: 300px; /* Adjust height */
+  border: 0;
+}
